@@ -103,8 +103,6 @@ Legend: ✔ Yes, ✘ No, \~ Partial/Conditional, N/A Not applicable
 
 ---
 
-Here’s the corrected section with authoritative links (verified):
-
 ## Notable Research & Papers
 
 ### Foundations & Classics
@@ -152,7 +150,6 @@ Here’s the corrected section with authoritative links (verified):
 
 * Nordhaus, W. (2015). *Climate Clubs: Overcoming Free-riding in International Climate Policy*. [PNAS](https://www.pnas.org/doi/10.1073/pnas.1501142112)
 * Tirole, J. (2017). *Economics for the Common Good*. [Princeton University Press](https://press.princeton.edu/books/hardcover/9780691175164/economics-for-the-common-good)
-
 
 ---
 
