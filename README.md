@@ -1,3 +1,8 @@
+
+<img width="8000" height="3000" alt="History of Mechanism Design for Public Goods" src="https://github.com/user-attachments/assets/63cb346a-d892-48d1-a6b6-c861594534a6" />
+
+Source: [Recerts Journal](https://recerts.org/history)
+
 # Awesome Public Goods Funding
 
 > In the last decade, decentralized finance and blockchain technology sparked a renaissance in public goods mechanism design (“crypto mechanism design”). This is a curated guide to the field of public goods funding — spanning **digital commons** and **global public goods**, with a focus on **mechanism design and novel experimentation**.
